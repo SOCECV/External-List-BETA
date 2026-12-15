@@ -270,6 +270,27 @@
 23.94.189.114 # EICAR prove
 67.205.179.61 # RCE Attempt
 194.150.166.244 # GitHub Actions CI Compromise
+45.184.85.18 # Exploits attempted CVE-2016-20016 CVE-2021-36260 CVE-2023-1389
+166.88.100.226 # CVE-2026-147577
+13.193.195.208 # CVE-2026-147577
+96.126.191.254 # CVE-2026-147577
+107.149.105.246 # CVE-2026-147577
+38.107.226.234 # NemesIIS CVE-2026-142748 - Threat actor source IP
+23.166.88.228 # NemesIIS CVE-2026-142748 - Threat actor source IP
+68.168.29.23 # NemesIIS CVE-2026-142748 - Threat actor source IP
+67.220.7.79 # NemesIIS CVE-2026-142748 - Threat actor source IP
+23.166.88.28 # NemesIIS CVE-2026-142748 - Threat actor source IP
+38.114.120.119 # NemesIIS CVE-2026-142748 - Threat actor source IP
+38.91.106.108 # NemesIIS CVE-2026-142748 - Threat actor source IP
+38.75.137.171 # NemesIIS CVE-2026-142748 - Threat actor source IP
+68.168.29.21 # NemesIIS CVE-2026-142748 - Threat actor source IP
+23.166.88.129 # NemesIIS CVE-2026-142748 - Threat actor source IP
+169.197.142.15 # NemesIIS CVE-2026-142748 - Threat actor source IP
+67.220.73.34 # NemesIIS CVE-2026-142748 - Threat actor source IP
+38.143.66.60 # NemesIIS CVE-2026-142748 - Threat actor source IP
+67.220.85.202 # NemesIIS CVE-2026-142748 - Threat actor source IP
+68.164.5.119 # NemesIIS CVE-2026-142748 - Threat actor source IP
+38.33.137.165 # NemesIIS CVE-2026-142748 - Cobalt Strike C2
 # Ref-ID: Mn-71-F31E
 103.10.87.52 # Found at BinaryDefense
 103.239.252.66 # Found at BinaryDefense
@@ -1498,6 +1519,79 @@
 87.121.84.128 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
 87.121.84.23 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
 87.121.84.74 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+
+88.210.63.10 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.11 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.12 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.13 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.2 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.3 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.4 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.5 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.61 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.62 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.8 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+88.210.63.9 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.10 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.23 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.31 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.48 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.65 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.202.233.66 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.240.118.113 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.240.118.144 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.240.118.174 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.240.118.243 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.240.118.65 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.92.240.192 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.92.240.194 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.92.241.16 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.92.241.18 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+91.92.241.19 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.57.45 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.57.86 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.85.163 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.85.174 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.85.181 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.85.194 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.255.85.195 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.110 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.123 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.131 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.133 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.145 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.154 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.157 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.167 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.170 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.171 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.172 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.173 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.174 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.180 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.181 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.182 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.187 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.192 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.197 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.210 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.236 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.33 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.34 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.71 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.77 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.78 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.79 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.80 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.84 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.88 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.92 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.94 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+92.63.197.98 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+93.123.109.124 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+93.123.109.184 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+94.26.88.83 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
+94.26.90.14 # Found at Spamhaus DROP, FireHOL Level 1 (Massive Aggregated)
 #Ref-ID: Weekly undefined
 45.83.220.211 # Qubole Cross-Account Access Abuse
 45.158.196.81 # GhostFrame C2
